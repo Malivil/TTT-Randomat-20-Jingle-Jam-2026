@@ -14,6 +14,17 @@ _ttt_randomat_jinglejam2026_ - Default: 1 - Whether this event is enabled.\
 _ttt_randomat_jinglejam2026_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
 _ttt_randomat_jinglejam2026_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.
 
+## Traffic Jam
+_Contributed By_: Malivil\
+Gives everyone a Detective Toy Car
+\
+\
+**ConVars**
+\
+_ttt_randomat_trafficjam_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_trafficjam_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_trafficjam_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.
+
 ## Wait... What's my ability again?
 _Contributed By_: Nick\
 Everyone has a randomly generated Amnesiac ability.\
