@@ -31,6 +31,17 @@ _ttt_randomat_midastouch_min_players_ - Default: 0 - The minimum number of playe
 _ttt_randomat_midastouch_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.\
 _randomat_midastouch_pap_ - Default: 0 - Whether to Pack-a-Punch the Golden Frying Pan (requires PAP addon)
 
+## Strange Bedfellows
+_Suggested By_: Corvatile\
+If the Detective dies while a Traitor lives, the Traitors win. Perhaps someone else would be willing to ally against the Traitors...
+\
+\
+**ConVars**
+\
+_ttt_randomat_bedfellows_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_bedfellows_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_bedfellows_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.
+
 ## Traffic Jam
 _Contributed By_: Malivil\
 Everyone gets a Detective Toy Car
