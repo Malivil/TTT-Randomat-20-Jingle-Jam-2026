@@ -1375,7 +1375,7 @@ globals = {
     "ROLE_DETRAITOR",
     "ROLE_PHOENIX",
     "ROLE_SERIALKILLER",
-    "ROLE_SURVIVALIST",fryingpan
+    "ROLE_SURVIVALIST",
 
     -- External addon constants and namespaces
     "EQUIP_PHD",
