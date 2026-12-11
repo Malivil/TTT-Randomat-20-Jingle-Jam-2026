@@ -19,6 +19,18 @@ _randomat_jinglejam2026_pitch_min_ - Default: 50 - Lower pitch shift limit.\
 _randomat_jinglejam2026_pitch_max_ - Default: 255 - Upper pitch shift limit.\
 _randomat_jinglejam2026_play_backwards_ - Default - Whether songs should play backwards when players move backwards.
 
+## Midas Touch
+_Suggested By_: MarioXHK\
+Replaces everyone's melee weapon with a Golden Frying Pan
+\
+\
+**ConVars**
+\
+_ttt_randomat_midastouch_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_midastouch_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_midastouch_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.\
+_randomat_midastouch_pap_ - Default: 0 - Whether to Pack-a-Punch the Golden Frying Pan (requires PAP addon)
+
 ## Traffic Jam
 _Contributed By_: Malivil\
 Everyone gets a Detective Toy Car
