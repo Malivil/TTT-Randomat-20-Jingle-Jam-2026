@@ -5,7 +5,7 @@ local PlayerIterator = player.Iterator
 local EVENT = {}
 
 EVENT.Title = "Wait... What's my ability again?"
-EVENT.Description = "Everyone has a randomly generated Amnesiac ability."
+EVENT.Description = "Everyone has a randomly generated Amnesiac ability"
 EVENT.id = "amnesiac"
 EVENT.Categories = {"fun", "moderateimpact"}
 
