@@ -5,14 +5,19 @@ A pack of [Randomat 2.0](https://github.com/Malivil/TTT-Randomat-20) events crea
 
 ## Jingle Jam 2026
 _Contributed By_: Malivil\
-?????
+Plays Jingle Bells while you walk!
 \
 \
 **ConVars**
 \
 _ttt_randomat_jinglejam2026_ - Default: 1 - Whether this event is enabled.\
 _ttt_randomat_jinglejam2026_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
-_ttt_randomat_jinglejam2026_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.
+_ttt_randomat_jinglejam2026_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.\
+_randomat_jinglejam2026_pitch_enable_ - Default: 1 - Whether to shift pitch based on movement speed.\
+_randomat_jinglejam2026_pitch_scale_ - Default: 1 - Scale of pitch change vs speed difference.\
+_randomat_jinglejam2026_pitch_min_ - Default: 50 - Lower pitch shift limit.\
+_randomat_jinglejam2026_pitch_max_ - Default: 255 - Upper pitch shift limit.\
+_randomat_jinglejam2026_play_backwards_ - Default - Whether songs should play backwards when players move backwards.
 
 ## Traffic Jam
 _Contributed By_: Malivil\
@@ -39,3 +44,4 @@ _ttt_randomat_amnesiac_weight_ - Default: -1 - The weight this event should use 
 
 # Special Thanks
 - [Game Icons](https://game-icons.net/) for the role icons
+- [Joel](https://steamcommunity.com/id/mrmrchoice) for the base code, notes, and core concept of "Jingle Jam 2026" from their "Sole Music" event.

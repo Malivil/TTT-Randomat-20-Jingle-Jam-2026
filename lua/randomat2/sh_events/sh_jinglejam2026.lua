@@ -1,0 +1,5 @@
+CreateConVar("randomat_jinglejam2026_pitch_enable", 1, FCVAR_REPLICATED, "Whether to shift pitch based on movement speed", 0, 1)
+CreateConVar("randomat_jinglejam2026_pitch_scale", 1, FCVAR_REPLICATED, "Scale of pitch change vs speed difference", 0, 10)
+CreateConVar("randomat_jinglejam2026_pitch_min", 50, FCVAR_REPLICATED, "Lower pitch shift limit", 1, 255)
+CreateConVar("randomat_jinglejam2026_pitch_max", 255, FCVAR_REPLICATED, "Upper pitch shift limit", 1, 255)
+CreateConVar("randomat_jinglejam2026_play_backwards", 1, FCVAR_REPLICATED, "Whether songs should play backwards when players move backwards", 0, 1)
