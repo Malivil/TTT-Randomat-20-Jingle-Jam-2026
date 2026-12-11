@@ -1,7 +1,7 @@
 local EVENT = {}
 
 EVENT.Title = "Traffic Jam"
-EVENT.Description = "Gives everyone a Detective Toy Car"
+EVENT.Description = "Everyone gets a Detective Toy Car"
 EVENT.id = "trafficjam"
 EVENT.Categories = {"fun", "moderateimpact"}
 

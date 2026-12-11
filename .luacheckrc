@@ -1375,10 +1375,11 @@ globals = {
     "ROLE_DETRAITOR",
     "ROLE_PHOENIX",
     "ROLE_SERIALKILLER",
-    "ROLE_SURVIVALIST",
+    "ROLE_SURVIVALIST",fryingpan
 
     -- External addon constants and namespaces
     "EQUIP_PHD",
+    "TTTPAP",
 
     -- JJ2026 Roles
     "AMNESIAC",

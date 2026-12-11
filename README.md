@@ -21,7 +21,7 @@ _randomat_jinglejam2026_play_backwards_ - Default - Whether songs should play ba
 
 ## Traffic Jam
 _Contributed By_: Malivil\
-Gives everyone a Detective Toy Car
+Everyone gets a Detective Toy Car
 \
 \
 **ConVars**
