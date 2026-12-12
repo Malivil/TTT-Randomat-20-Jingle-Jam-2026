@@ -21,7 +21,8 @@ _randomat_jinglejam2026_play_backwards_ - Default - Whether songs should play ba
 
 ## Midas Touch
 _Suggested By_: MarioXHK\
-Replaces everyone's melee weapon with a Golden Frying Pan
+Replaces everyone's melee weapon with a Golden Frying Pan\
+*Requires the [TF2 Weapon Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3484716425) to run.*
 \
 \
 **ConVars**
@@ -44,7 +45,8 @@ _ttt_randomat_bedfellows_weight_ - Default: -1 - The weight this event should us
 
 ## Traffic Jam
 _Contributed By_: Malivil\
-Everyone gets a Detective Toy Car
+Everyone gets a Detective Toy Car\
+*Requires [Pack-a-Punch](https://steamcommunity.com/sharedfiles/filedetails/?id=3043605644), [Cozy Coupe (Simfphys)](https://steamcommunity.com/workshop/filedetails/?id=2893718679), [[simfphys] LUA Vehicles - Base](https://steamcommunity.com/workshop/filedetails/?id=771487490), and [Airboat Spawner [TTT]](https://steamcommunity.com/sharedfiles/filedetails/?id=1861630458) to run.*
 \
 \
 **ConVars**
