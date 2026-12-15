@@ -3,6 +3,20 @@ A pack of [Randomat 2.0](https://github.com/Malivil/TTT-Randomat-20) events crea
 
 # Events
 
+## Are You a "People Person"?
+_Suggested By_: BoboMcGraw\
+You either like people or you don't, stray too far or get too close and you take damage
+\
+\
+**ConVars**
+\
+_ttt_randomat_peopleperson_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_peopleperson_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_peopleperson_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.\
+_randomat_peopleperson_radius_ - Default: 6 - This distance (in meters) before a player is considered "close" to another.\
+_randomat_peopleperson_interval_ - Default: 10 - The cooldown (in seconds) between damage instances.\
+_randomat_peopleperson_damage_ - Default: 1 - How much damage to do each interval.
+
 ## Jingle Jam 2026
 _Contributed By_: Malivil\
 Plays Jingle Bells while you walk!
