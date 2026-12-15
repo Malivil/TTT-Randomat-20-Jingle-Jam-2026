@@ -34,7 +34,7 @@ end
 
 function EVENT:Condition()
     -- Don't run this event when there's a killer so they don't lose their throwable crowbar
-    if player.IsRoleLiving(ROLE_KILLER) then return false end
+    if cvars.Bool("ttt_killer_crowbar_enabled") and player.IsRoleLiving(ROLE_KILLER) then return false end
 
     local fryingpan = weapons.Get("weapon_ttt_tf2_goldenfryingpan")
     return IsValid(fryingpan)
