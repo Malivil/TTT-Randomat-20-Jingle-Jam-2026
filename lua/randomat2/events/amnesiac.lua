@@ -39,7 +39,7 @@ function EVENT:End()
 end
 
 function EVENT:Condition()
-    if not AMNESIAC then return false end
+    if not AMNESIAC then return false, "Requires the JJ2026 Roles Pack to be installed" end
 end
 
 Randomat:register(EVENT)

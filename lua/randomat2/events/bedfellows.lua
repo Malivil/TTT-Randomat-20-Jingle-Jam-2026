@@ -24,6 +24,8 @@ function EVENT:Begin()
 end
 
 function EVENT:Condition()
+    if not CR_VERSION then return false, "This event is only available in the new CR" end
+
     local detCount = 0
     local tCount = 0
     local indepCount = 0
@@ -37,7 +39,7 @@ function EVENT:Condition()
         end
     end
 
-    return detCount == 1 and tCount > 0 and indepCount > 0
+    return detCount == 1 and tCount > 0 and indepCount > 0, "Requires 1 detective and at least 1 traitor and 1 independent to be alive"
 end
 
 Randomat:register(EVENT)

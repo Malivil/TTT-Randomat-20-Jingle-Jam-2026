@@ -16,11 +16,11 @@ end
 
 local carModel = Model("models/simfphys_vehicle1/cozycoupe.mdl")
 function EVENT:Condition()
-    if not TTTPAP then return false end
-    if not util.IsValidModel(carModel) then return false end
+    if not TTTPAP then return false, "Requires the Pack-a-Punch to run" end
+    if not util.IsValidModel(carModel) then return false, "Requires the Cozy Coupe to run" end
 
     local airboat = weapons.Get("equip_airboat")
-    return IsValid(airboat)
+    return IsValid(airboat), "Requires the Airboat Spawner to run"
 end
 
 Randomat:register(EVENT)
