@@ -70,7 +70,7 @@ end
 
 function EVENT:Condition()
     -- Double negate to confirm truthy or falsy to specifically true/false
-    return not not CR_VERSION, "This event is only available in the new CR"
+    return not not CR_VERSION, "This event is only available in the new Custom Roles"
 end
 
 function EVENT:GetConVars()
