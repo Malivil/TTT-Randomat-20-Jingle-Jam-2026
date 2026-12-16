@@ -17,6 +17,19 @@ _randomat_peopleperson_radius_ - Default: 6 - This distance (in meters) before a
 _randomat_peopleperson_interval_ - Default: 10 - The cooldown (in seconds) between damage instances.\
 _randomat_peopleperson_damage_ - Default: 1 - How much damage to do each interval.
 
+## Glowworms
+_Suggested By_: Wnedill\
+Players glow to show the team of one of the other players looking at them
+\
+\
+**ConVars**
+\
+_ttt_randomat_glowworms_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_glowworms_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_glowworms_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.\
+_randomat_glowworms_min_lookers_ - Default: 2 - The minimum number of people looking at a player before they start to glow.\
+_randomat_glowworms_hold_time_ - Default: 5 - How often (in seconds) the color can update.
+
 ## Jingle Jam 2026
 _Contributed By_: Malivil\
 Plays Jingle Bells while you walk!

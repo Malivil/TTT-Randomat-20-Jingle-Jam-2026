@@ -1,0 +1,2 @@
+CreateConVar("randomat_glowworms_min_lookers", 2, FCVAR_REPLICATED, "The minimum number of people looking at a player before they start to glow", 1, 64)
+CreateConVar("randomat_glowworms_hold_time", 5, FCVAR_REPLICATED, "How often (in seconds) the color can update", 1, 60)
