@@ -40,4 +40,22 @@ function EVENT:Condition()
     return not not CR_VERSION, "This event is only available in the new Custom Roles"
 end
 
+function EVENT:GetConVars()
+    local sliders = {}
+    for _, v in ipairs({"min_lookers", "hold_time"}) do
+        local name = "randomat_" .. self.id .. "_" .. v
+        if ConVarExists(name) then
+            local convar = GetConVar(name)
+            table.insert(sliders, {
+                cmd = v,
+                dsc = convar:GetHelpText(),
+                min = convar:GetMin(),
+                max = convar:GetMax(),
+                dcm = 0
+            })
+        end
+    end
+    return sliders
+end
+
 Randomat:register(EVENT)
