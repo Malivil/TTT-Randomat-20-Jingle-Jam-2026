@@ -1,7 +1,7 @@
 local EVENT = {}
 
 EVENT.Title = "Better Jester?"
-EVENT.Description = ""
+EVENT.Description = "Turns a jester into a Better Jester who causes the whole team of whoever kills them to die"
 EVENT.id = "betterjester"
 EVENT.Categories = {"biased_traitor", "rolechange", "largeimpact"}
 
@@ -9,6 +9,11 @@ function EVENT:Initialize()
     timer.Simple(1, function()
         BETTERJESTER:RegisterRole()
     end)
+end
+
+function EVENT:BeforeEventTrigger(ply, options, ...)
+    -- Update this in case the role names have been changed
+    self.Description = "Turns " .. Randomat:GetRoleExtendedString(ROLE_JESTER):lower() .. " into " .. Randomat:GetRoleExtendedString(ROLE_BETTERJESTER):lower() .. " who causes the whole team of whoever kills them to die"
 end
 
 function EVENT:Begin()

@@ -17,6 +17,17 @@ _randomat_peopleperson_radius_ - Default: 6 - This distance (in meters) before a
 _randomat_peopleperson_interval_ - Default: 10 - The cooldown (in seconds) between damage instances.\
 _randomat_peopleperson_damage_ - Default: 1 - How much damage to do each interval.
 
+## Better Jester?
+_Suggested By_: Mynt\
+Turns a jester into a Better Jester who causes the whole team of whoever kills them to die
+\
+\
+**ConVars**
+\
+_ttt_randomat_betterjester_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_betterjester_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_betterjester_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.
+
 ## Gimme!
 _Suggested By_: Guyboo\
 Pushing a player causes them to drop their held weapon
