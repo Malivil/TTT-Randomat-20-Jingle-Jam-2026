@@ -17,6 +17,18 @@ _randomat_peopleperson_radius_ - Default: 6 - This distance (in meters) before a
 _randomat_peopleperson_interval_ - Default: 10 - The cooldown (in seconds) between damage instances.\
 _randomat_peopleperson_damage_ - Default: 1 - How much damage to do each interval.
 
+## Gimme!
+_Suggested By_: Guyboo\
+Pushing a player causes them to drop their held weapon
+\
+\
+**ConVars**
+\
+_ttt_randomat_gimme_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_gimme_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_gimme_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.\
+_randomat_gimme_drop_crowbar_ - Default: 0 - Whether to drop a player's crowbar if that's what they are holding.
+
 ## Glowworms
 _Suggested By_: Wnedill\
 Players glow to show the team of one of the other players looking at them
@@ -47,7 +59,7 @@ _randomat_jinglejam2026_pitch_max_ - Default: 255 - Upper pitch shift limit.\
 _randomat_jinglejam2026_play_backwards_ - Default - Whether songs should play backwards when players move backwards.
 
 ## Live, Damn You!
-_Suggested By_: Guyboo
+_Suggested By_: Guyboo\
 Detectives can beat bodies with crowbars or pick them up and smash them into walls to revive players
 \
 \
