@@ -34,7 +34,7 @@ end
 
 function EVENT:Begin()
     for i, p in ipairs(self:GetPlayers(true)) do
-        p.RdmtPeoplePersonClose = i % 2
+        p.RdmtPeoplePersonClose = i % 2 == 0
         p.RdmtPeoplePersonNextDamage = 0
 
         timer.Simple(0, function()
