@@ -33,6 +33,19 @@ _randomat_jinglejam2026_pitch_min_ - Default: 50 - Lower pitch shift limit.\
 _randomat_jinglejam2026_pitch_max_ - Default: 255 - Upper pitch shift limit.\
 _randomat_jinglejam2026_play_backwards_ - Default - Whether songs should play backwards when players move backwards.
 
+## Live, Damn You!
+_Suggested By_: Guyboo
+Detectives can beat bodies with crowbars or pick them up and smash them into walls to revive players
+\
+\
+**ConVars**
+\
+_ttt_randomat_livedamnyou_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_livedamnyou_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_livedamnyou_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.\
+_randomat_livedamnyou_debounce_ - Default: 2 - How often (in seconds) a ragdoll can be damaged to progress toward resurrection.\
+_randomat_livedamnyou_max_progress_ - Default: 20 - The maximum progress toward resurrection that each damage event can cause.
+
 ## Midas Touch
 _Suggested By_: MarioXHK\
 Replaces everyone's melee weapon with a Golden Frying Pan\
