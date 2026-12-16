@@ -1,0 +1,50 @@
+local EVENT = {}
+
+EVENT.Title = "Better Jester?"
+EVENT.Description = ""
+EVENT.id = "betterjester"
+EVENT.Categories = {"biased_traitor", "rolechange", "largeimpact"}
+
+function EVENT:Initialize()
+    timer.Simple(1, function()
+        BETTERJESTER:RegisterRole()
+    end)
+end
+
+function EVENT:Begin()
+    local jester
+    for _, p in ipairs(self:GetAlivePlayers(true)) do
+        if Randomat:IsJesterTeam(p) then
+            jester = p
+            break
+        end
+    end
+
+    if not IsPlayer(jester) then return end
+    Randomat:SetRole(jester, ROLE_BETTERJESTER)
+    SendFullStateUpdate()
+    Randomat:PrintMessage(jester, MSG_PRINTBOTH, "You are now the " .. ROLE_STRINGS[ROLE_BETTERJESTER] .. "! If someone kills you, their whole team dies")
+
+    self:AddHook("PlayerDeath", function(victim, inflictor, attacker)
+        if not victim:IsRole(ROLE_BETTERJESTER) then return end
+
+        for _, p in ipairs(self:GetAlivePlayers()) do
+            if p:IsSameTeam(attacker) then
+                p:Kill()
+            end
+        end
+    end)
+end
+
+function EVENT:Condition()
+    if not CR_VERSION then return false, "This event is only available in the new CR" end
+
+    for _, p in ipairs(self:GetAlivePlayers()) do
+        if Randomat:IsJesterTeam(p) then
+            return true
+        end
+    end
+    return false, "This event requires a living member of the jester team"
+end
+
+Randomat:register(EVENT)
