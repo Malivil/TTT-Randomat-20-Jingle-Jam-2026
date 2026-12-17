@@ -28,7 +28,9 @@ function EVENT:Begin()
     if not IsPlayer(jester) then return end
     Randomat:SetRole(jester, ROLE_BETTERJESTER)
     SendFullStateUpdate()
-    Randomat:PrintMessage(jester, MSG_PRINTBOTH, "You are now the " .. ROLE_STRINGS[ROLE_BETTERJESTER] .. "! If someone kills you, their whole team dies")
+    timer.Simple(0, function()
+        Randomat:PrintMessage(jester, MSG_PRINTBOTH, "You are now the " .. ROLE_STRINGS[ROLE_BETTERJESTER] .. "! If someone kills you, their whole team dies")
+    end)
 
     self:AddHook("PlayerDeath", function(victim, inflictor, attacker)
         if not victim:IsRole(ROLE_BETTERJESTER) then return end
