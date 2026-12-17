@@ -47,7 +47,6 @@ function EVENT:Begin()
 
         -- If this player isn't looking anymore, don't lock the color anymore either
         if lookerByPly[sid64] and not table.HasValue(lookers, lookerByPly[sid64]) then
-            print(sid64, "Looker isn't looking anymore")
             colorByPly[sid64] = nil
             lookerByPly[sid64] = nil
             nextColor[sid64] = nil
@@ -57,7 +56,6 @@ function EVENT:Begin()
         local curTime = CurTime()
         -- Lock the color for hold_time
         if nextColor[sid64] and nextColor[sid64] < curTime then
-            print(sid64, "color locked")
             return end
 
         -- Choose a random looker and use their team color
