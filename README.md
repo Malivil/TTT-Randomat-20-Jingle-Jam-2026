@@ -109,6 +109,18 @@ _randomat_pointsmeanvictory_protect_time_ - Default: 15 - How long after player 
 _randomat_pointsmeanvictory_respawn_time_ - Default: 5 - How long before a dead player respawns.\
 _randomat_pointsmeanvictory_point_limit_ - Default: 25 - How many points a player must get to win.
 
+## Potato Tag Scramble
+_Suggested By_: CamelChip\
+Free-for-all where you earn points for kills and whoever gets to the target first wins
+\
+\
+**ConVars**
+\
+_ttt_randomat_potatotag_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_potatotag_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_potatotag_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.\
+_randomat_potatotag_explode_time_ - Default: 30 - How long (in seconds) before the Hot Potato should explode.
+
 ## Strange Bedfellows
 _Suggested By_: Corvatile\
 If the Detective dies while a Traitor lives, the Traitors win. Perhaps someone else would be willing to ally against the Traitors...
