@@ -1380,6 +1380,7 @@ globals = {
     -- External addon constants and namespaces
     "EQUIP_PHD",
     "TTTPAP",
+    "fn_CleanUpAll", -- From Hot Potato
 
     -- JJ2026 Roles
     "AMNESIAC",
