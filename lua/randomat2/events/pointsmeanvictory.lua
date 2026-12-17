@@ -24,7 +24,6 @@ function EVENT:Begin()
     -- Stop win checks so the only way to win is if someone gets the points
     StopWinChecks()
 
-    -- Set up each player with their first weapon
     for i, p in player.Iterator() do
         -- Convert everyone to innocents
         Randomat:SetRole(p, ROLE_INNOCENT)
@@ -143,17 +142,9 @@ function EVENT:Begin()
             StopInvulnerability(attacker)
         end)
     end
-
-    -- Disable shops by removing credits
-    timer.Create("PointMeanVictoryNoCreditsTimer", 0, 0, function()
-        for _, ply in player.Iterator() do
-            ply:SetCredits(0)
-        end
-    end)
 end
 
 function EVENT:End()
-    timer.Remove("PointMeanVictoryNoCreditsTimer")
     for _, p in player.Iterator() do
         if not IsPlayer(p) then continue end
         if p.RdmtPMVRespawnTime then
