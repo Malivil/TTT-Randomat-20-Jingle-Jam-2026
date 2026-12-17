@@ -53,6 +53,19 @@ _ttt_randomat_glowworms_weight_ - Default: -1 - The weight this event should use
 _randomat_glowworms_min_lookers_ - Default: 2 - The minimum number of people looking at a player before they start to glow.\
 _randomat_glowworms_hold_time_ - Default: 5 - How often (in seconds) the color can update.
 
+## Hey! Riddle me this!
+_Suggested By_: BoboMcGraw\
+Answer each riddle in chat within the configurable amount of time OR DIE!
+\
+\
+**ConVars**
+\
+_ttt_randomat_riddlemethis_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_riddlemethis_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_riddlemethis_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.\
+_randomat_riddlemethis_timer_ - Default: 20 - The amount of time players have to answer each riddle.\
+_randomat_riddlemethis_kill_wrong_ - Default: 1 - Whether to kill players who answer the riddle incorrectly.
+
 ## Jingle Jam 2026
 _Contributed By_: Malivil\
 Plays Jingle Bells while you walk!
@@ -173,3 +186,4 @@ _randomat_yogscare_display_time_ - Default: 3 - How long (in seconds) the popup 
 # Special Thanks
 - [Game Icons](https://game-icons.net/) for the role icons
 - [Joel](https://steamcommunity.com/id/mrmrchoice) for the base code, notes, and core concept of "Jingle Jam 2026" from their "Sole Music" event.
+- [Parade](https://parade.com/947956/parade/riddles/), The Hobbit, and Hitchhiker's Guide to the Galaxy for the riddles used by the "Riddle Me This" event.
