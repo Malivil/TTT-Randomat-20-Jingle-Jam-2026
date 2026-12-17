@@ -33,7 +33,7 @@ function EVENT:Begin()
     local display_time = GetConVar("randomat_yogscare_display_time"):GetInt()
     timer.Create("RdmtYogscare", math.random(min, max), 0, function()
         local scare = scares[math.random(#scares)]
-        local index = math.random(1, scare.sound_count)
+        local index = math.random(scare.sound_count)
 
         net.Start("RdmtYogscareScare")
             net.WriteString(scare.name)
