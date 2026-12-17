@@ -3,7 +3,8 @@ local EVENT = {}
 EVENT.Title = "Midas Touch"
 EVENT.Description = "Replaces everyone's melee weapon with a Golden Frying Pan"
 EVENT.id = "midastouch"
-EVENT.Categories = {"fun", "largeimpact"}
+EVENT.Type = EVENT_TYPE_WEAPON_OVERRIDE
+EVENT.Categories = {"fun", "item", "largeimpact"}
 
 CreateConVar("randomat_midastouch_pap", "0", FCVAR_NONE, "Whether to Pack-a-Punch the Golden Frying Pan (requires PAP addon)", 0, 1)
 

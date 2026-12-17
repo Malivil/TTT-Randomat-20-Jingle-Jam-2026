@@ -3,7 +3,7 @@ local EVENT = {}
 EVENT.Title = "Traffic Jam"
 EVENT.Description = "Everyone gets a Detective Toy Car"
 EVENT.id = "trafficjam"
-EVENT.Categories = {"fun", "moderateimpact"}
+EVENT.Categories = {"fun", "item", "moderateimpact"}
 
 function EVENT:Begin()
     for _, ply in ipairs(self:GetAlivePlayers()) do
