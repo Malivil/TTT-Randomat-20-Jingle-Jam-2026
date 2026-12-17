@@ -144,6 +144,20 @@ _ttt_randomat_amnesiac_ - Default: 1 - Whether this event is enabled.\
 _ttt_randomat_amnesiac_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
 _ttt_randomat_amnesiac_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.
 
+## Yogscare
+_Suggested By_: Tryhardsupreme\
+Shows a Yogscast member PNG and plays a clip of them yelling.
+\
+\
+**ConVars**
+\
+_ttt_randomat_yogscare_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_yogscare_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_yogscare_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.
+_randomat_yogscare_timer_min_ - Default: 5 - How often (in seconds) a popup should happen, minimum.\
+_randomat_yogscare_timer_max_ - Default: 30 - How often (in seconds) a popup should happen, maximum.\
+_randomat_yogscare_display_time_ - Default: 3 - How long (in seconds) the popup should show.
+
 # Special Thanks
 - [Game Icons](https://game-icons.net/) for the role icons
 - [Joel](https://steamcommunity.com/id/mrmrchoice) for the base code, notes, and core concept of "Jingle Jam 2026" from their "Sole Music" event.
