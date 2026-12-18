@@ -718,6 +718,7 @@ globals = {
     "ClientsideModel",
     "Color",
     "ColorAlpha",
+    "ColorRand",
     "ColorToHSL",
     "ConVarExists",
     "CreateClientConVar",
