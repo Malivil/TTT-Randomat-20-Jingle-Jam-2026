@@ -146,6 +146,17 @@ _ttt_randomat_bedfellows_ - Default: 1 - Whether this event is enabled.\
 _ttt_randomat_bedfellows_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
 _ttt_randomat_bedfellows_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.
 
+## Streamer Mode
+_Suggested By_: Spaaz\
+Watching your own stream while playing can be distracting... but maybe chat will be helpful
+\
+\
+**ConVars**
+\
+_ttt_randomat_streamermode_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_streamermode_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_streamermode_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.
+
 ## Traffic Jam
 _Contributed By_: Malivil\
 Everyone gets a Detective Toy Car\
@@ -187,4 +198,4 @@ _randomat_yogscare_display_time_ - Default: 3 - How long (in seconds) the popup 
 # Special Thanks
 - [Game Icons](https://game-icons.net/) for the role icons
 - [Joel](https://steamcommunity.com/id/mrmrchoice) for the base code, notes, and core concept of "Jingle Jam 2026" from their "Sole Music" event.
-- [Parade](https://parade.com/947956/parade/riddles/), The Hobbit, and Hitchhiker's Guide to the Galaxy for the riddles used by the "Riddle Me This" event.
+- [Parade](https://parade.com/947956/parade/riddles/), [Planbee](https://planbee.com/blogs/news/riddles-for-kids), [Good Housekeeping](https://www.goodhousekeeping.com/uk/lifestyle/a62746372/riddles-for-adults/), The Hobbit, and Hitchhiker's Guide to the Galaxy for the riddles used by the "Riddle Me This" event.
