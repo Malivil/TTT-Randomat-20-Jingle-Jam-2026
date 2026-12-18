@@ -124,7 +124,8 @@ _randomat_pointsmeanvictory_point_limit_ - Default: 25 - How many points a playe
 
 ## Potato Tag Scramble
 _Suggested By_: CamelChip\
-Free-for-all where you earn points for kills and whoever gets to the target first wins
+Free-for-all where you earn points for kills and whoever gets to the target first wins\
+_Requires the [[TTT/2] Hot Potato!](https://steamcommunity.com/workshop/filedetails/?id=2377790970) to run._
 \
 \
 **ConVars**
