@@ -32,8 +32,8 @@ function EVENT:Begin()
     model:Dock(FILL)
     model:SetModel(client:GetModel())
      -- Disable default rotation
-    function model:LayoutEntity(ent) return end
-    function model.Entity:GetPlayerColor() return client:GetPlayerColor() end
+    model.LayoutEntity = function(ent) return end
+    model.Entity.GetPlayerColor = function() return client:GetPlayerColor() end
 
     local head = model.Entity:LookupBone("ValveBiped.Bip01_Head1")
     -- If this model has a head, zoom in to it
