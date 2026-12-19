@@ -21,17 +21,23 @@ local playerNames = {
     "nico.solders",
     "Ansel_Thorne",
     "ControllerKid",
-    "Aurora_27"
+    "Aurora_27",
+    "xX_Darkblade_Xx"
 }
 local playerColors = {}
 local messages = {
+    ["beggar"] = {
+        "TOY TOY TOY",
+        "give 'em something good!"
+    },
     ["credits"] = {
         "cash money",
         "bling bling",
         "$$$",
         "get that cheddar",
         "what are you going to buy?",
-        "get an RMB!"
+        "get an RMB!",
+        "why no spend creds"
     },
     ["death"] = {
         "RIP in peace",
@@ -79,7 +85,8 @@ local messages = {
         "lmao bang",
         "bang, bang bitch",
         "HAVE AT YOU!",
-        "blam blam"
+        "blam blam",
+        "they're obviously jester lol"
     },
     ["spawn"] = {
         "SOMEHOW PALPATINE HAS RETURNED",
@@ -111,6 +118,7 @@ local messages = {
     }
 }
 local frequency = {
+    ["beggar"] = 1,
     ["credits"] = 0.5,
     ["death"] = 0.5,
     ["detective"] = 0.5,
@@ -171,6 +179,9 @@ function EVENT:Begin()
     self:AddHook("TTTPlayerRoleChanged", function(ply, oldRole, role)
         if oldRole == ROLE_NONE then return end
         SendChat("role")
+        if oldRole == ROLE_BEGGAR then
+            SendChat("beggar")
+        end
     end)
 
     self:AddHook("PostEntityFireBullets", function(ent, data)
@@ -198,7 +209,10 @@ function EVENT:Begin()
     local function SendRoleFeature()
         SendChat("rolefeature")
     end
-    self:AddHook("TTTBeggarConvert", SendRoleFeature)
+    self:AddHook("TTTBeggarConvert", function()
+        SendRoleFeature()
+        SendChat("beggar")
+    end)
     self:AddHook("TTTCupidLoversChosen", SendRoleFeature)
     self:AddHook("TTTCurePlayer", SendRoleFeature)
     self:AddHook("TTTDetectiveLikePromoted", SendRoleFeature)
