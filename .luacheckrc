@@ -1388,7 +1388,9 @@ globals = {
     "ROLE_AMNESIAC",
 
     -- JJ2026 Randomat
+    "ANDY",
     "BETTERJESTER",
+    "ROLE_ANDY",
     "ROLE_BETTERJESTER"
 }
 std = {
