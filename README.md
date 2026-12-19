@@ -3,6 +3,18 @@ A pack of [Randomat 2.0](https://github.com/Malivil/TTT-Randomat-20) events crea
 
 # Events
 
+## Andy's Coming
+_Suggested By_: Jambobinator\
+Turns an independent player into Andy who causes players to ragdoll and go blind when they get near
+\
+\
+**ConVars**
+\
+_ttt_randomat_andyscoming_ - Default: 1 - Whether this event is enabled.\
+_ttt_randomat_andyscoming_min_players_ - Default: 0 - The minimum number of players required for this event to start.\
+_ttt_randomat_andyscoming_weight_ - Default: -1 - The weight this event should use during the randomized event selection process.\
+_randomat_andyscoming_radius_ - Default: 6 - This distance (in meters) before a player is considered "close" to another.
+
 ## Are You a "People Person"?
 _Suggested By_: BoboMcGraw\
 You either like people or you don't, stray too far or get too close and you take damage
