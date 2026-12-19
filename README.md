@@ -3,7 +3,7 @@ A pack of [Randomat 2.0](https://github.com/Malivil/TTT-Randomat-20) events crea
 
 # Events
 
-## Andy's Coming
+## Andy's Coming!
 _Suggested By_: Jambobinator\
 Turns an independent player into Andy who causes players to ragdoll and go blind when they get near
 \
