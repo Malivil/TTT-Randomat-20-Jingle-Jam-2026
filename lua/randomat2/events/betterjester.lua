@@ -44,7 +44,7 @@ function EVENT:Begin()
 end
 
 function EVENT:Condition()
-    if not CR_VERSION then return false, "This event is only available in the new CR" end
+    if not CR_VERSION then return false, "This event is only available in the new Custom Roles" end
 
     for _, p in ipairs(self:GetAlivePlayers()) do
         if Randomat:IsJesterTeam(p) then
